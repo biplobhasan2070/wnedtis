@@ -1,0 +1,88 @@
+-- Downloaded via ManifestHub Lua Generator
+-- Site: https://manifesthub.uk
+-- Telegram: @manifesthab
+-- Date: 2026-12-12 13:29:00
+-- Game: GRID 2
+-- AppID: 44350
+-- DLCs Added: 12 (0 keyless, 12 keyed, 0 keyed-missing-key)
+-- Depots Added: 24
+-- Manifests: 36
+-- Source: Local Generation
+
+addappid(44350, 1, "bf5033d9b7a50e23980e0e09c3dbd1c92932f55d3c7fe33c7c6421094d2f5273")
+
+-- DLC (12)
+addappid(221160, 1, "da009ed7003b91145ac61787b8e448fec4e8dc5e37e7435138900c13bc811b7d")  -- GRID 2 McLaren Racing Pack
+setManifestid(221160, "8069434556371528384", 32306880)
+addappid(221161, 1, "dd6ae1c276a061cbc6e83ea65e334505eaeb7512796ff8f98f3f96ddac4028e8")  -- GRID 2 IndyCar Pack
+setManifestid(221161, "1248556335866277058", 55432239)
+addappid(221162, 1, "4f9785101ecf21ee5062b6869e4aca151f2fe1d891cbeb6b71404edffae1438f")  -- GRID 2 GTR Racing Pack
+setManifestid(221162, "5398168424547563731", 68286265)
+addappid(221164, 1, "9ee83e14c5b5d46b7a0cca143cce7f10f7567df005af3a698c332e5d488cada6")  -- GRID 2 Headstart Pack
+setManifestid(221164, "7285946842391637397", 8735718)
+addappid(221165, 1, "2dd7753ece7eab7bcb5c09542b923a6e0171b8c3c00e750063ad849c6aec9cda")  -- GRID 2 Super Modified Pack
+setManifestid(221165, "1756653353319905505", 40928664)
+addappid(221166, 1, "c609774f61bce7485e1d8b4d90dafdf97eb40ba03db48b501282d766231fe458")  -- GRID 2 Peak Performance Pack
+setManifestid(221166, "568387320358617552", 61955346)
+addappid(221167, 1, "be295825249e6270eaa8a8409c7514dcec015b57ccc7f7069a57c6bb1598afe0")  -- GRID 2 Drift Pack
+setManifestid(221167, "7187182972952801372", 44503853)
+addappid(221168, 1, "43aaec99846c090813152f5d8ad2354e94ba53e7ed423f0847803282f3239af7")  -- GRID 2 Unlock All Cars
+setManifestid(221168, "3418920545177731273", 430340)
+addappid(221169, 1, "a6c3f34089b53e67ba7cbf77a94a2eeb5f48cb17234755f8f18492ad7c424150")  -- GRID 2 Demolition Derby Pack
+setManifestid(221169, "3394746936207159743", 99591603)
+addappid(255690, 1, "da4dd5062b761d300096472e9339cbdcb330be1da0b6f6ea5d5af1861a1faada")  -- GRID 2 Spa-Francorchamps Track Pack
+setManifestid(255690, "3536640631033207548", 144237775)
+addappid(255691, 1, "d7adae3e41be77aa5327151279d83e4bed0e8b9e3b9784be856e98549c6781fd")  -- GRID 2 Bathurst Track Pack
+setManifestid(255691, "207118168557333828", 119918127)
+addappid(255692, 1, "1b1c610d8c1937e7646f4d71345033ad879e6d09ed0f0e197153dd1fe6ada5e9")  -- GRID 2 Classic GRID Car Pack
+setManifestid(255692, "3537679310327491349", 23394983)
+
+-- Depots with known keys (24)
+addappid(44351, 1, "c9edd42555fe4e9a819aed5f4c4cfb07c8a8e00ea0ffcc58564efb4d75f63c3a")  -- GRID 2 windows depot
+setManifestid(44351, "7979115266388470546", 10314771130)
+addappid(44352, 1, "75933311d0a979414c24af5377993017ebeadff821c20a6532f50a7039ff4431")  -- GRID 2 windows depot
+setManifestid(44352, "3450017075319340690", 31326208)
+addappid(44354, 1, "aa70468006ebd874da00873938a7f66c444698da460866e54e035b6ef7f3cb6d")  -- GRID 2 macos depot
+setManifestid(44354, "8244091322829898715", 10276052686)
+addappid(44355, 1, "56e0735fa9372af734a1abfcba68d04d7c463426e68f5f8cded955d1c4791428")  -- GRID 2 macos depot
+setManifestid(44355, "1695152336495756411", 54256955)
+addappid(44356, 1, "a1dbb6f34d3a85532fb8057e4d040763880ec5586189fa352013301e00d4df94")  -- GRID 2 macos depot
+setManifestid(44356, "226654335048042522", 32306894)
+addappid(44357, 1, "c4e905d5028ff2c1af46341a4d2b65ea9804782d44a11831327f2df78a245864")  -- GRID 2 macos depot
+setManifestid(44357, "2532180855725340443", 55432246)
+addappid(44358, 1, "dd8e132cd7c4f540419a31e06d4d8fe74739d33f6a18b730abfea90666e3a7be")  -- GRID 2 macos depot
+setManifestid(44358, "5725300684026640524", 68286275)
+addappid(44359, 1, "3b70a40b1db869dcdea750d2bd98b1b2602e19d3bbd68bcfa76113adff8af3fd")  -- GRID 2 macos depot
+setManifestid(44359, "581951751426400443", 8735727)
+addappid(221163, 1, "f987f4bceca6ed47339236a0d54db3ff545ca36a9a0b3f8269f5654893c7b7f3")  -- GRID 2 macos depot
+setManifestid(221163, "655157549813590328", 21440626)
+addappid(221170, 1, "98c0725016ff6259cb708cccd3d986303a6d6d27265f9a7d8ece466e7d8a5a38")  -- GRID 2 macos depot
+setManifestid(221170, "2901387474636003169", 36380538)
+addappid(221171, 1, "58b26f30e58807d626e88f376414561983d6429cbcf6e40ddf0e3a6561a51015")  -- GRID 2 macos depot
+setManifestid(221171, "541092100357521311", 23226109)
+addappid(221172, 1, "19e04ec4383d6d552bf1d5a31c409da2fb11e46c6d937ea5ff7f110ecbae0e16")  -- GRID 2 macos depot
+setManifestid(221172, "5196924219357015123", 430355)
+addappid(221173, 1, "6745b24e8db2635064fba1216678f52c7302e55a9d3e59a68c32be7e24e8d822")  -- GRID 2 macos depot
+setManifestid(221173, "8807743522688411059", 99591613)
+addappid(221174, 1, "ee6be9a16adfd63f6da3c42ffc1032c0456e2067ecafe0bdcd584395890edb5f")  -- GRID 2 macos depot
+setManifestid(221174, "7435321063637581357", 144237792)
+addappid(221175, 1, "27b7fce38750359f36c32dbe42dcd4ff5d2a454c79f89d128e070ce737d43a87")  -- GRID 2 macos depot
+setManifestid(221175, "2165730504105757169", 119918135)
+addappid(221176, 1, "931a9099e0b5e7a9a9e3924fd1c1da428ce436b843686a96b6d0a051b231fd56")  -- GRID 2 macos depot
+setManifestid(221176, "3741838041904184432", 23394995)
+addappid(221177, 1, "efb2e68f6c18d23d6593a4889a4e10dc85adc33d3cf7319510d8181ec7f7a557")  -- GRID 2 macos english depot
+setManifestid(221177, "3569898703056259057", 2)
+addappid(221178, 1, "a15cbd667c2c07e94ca4327222c6575e82531238b7ca5274cf0e377e0c29efdf")  -- GRID 2 macos german depot
+setManifestid(221178, "1694646830077686158", 2)
+addappid(221179, 1, "399c6bffb775829a6cea6f4f4e3a843f57f19d8d5b1a01b524c87c91f30e98d9")  -- GRID 2 macos french depot
+setManifestid(221179, "3060012819740768010", 2)
+addappid(255693, 1, "734a698eb45c562ad868b0e2ee8bcfc574cb5c4df20b8fa93c5e3e59a4600353")  -- GRID 2 macos italian depot
+setManifestid(255693, "3794946219417461150", 2)
+addappid(255694, 1, "36f71ac1a0bba995af4878d208c33f9df68ce432b77d6d42d6d60ee02f136310")  -- GRID 2 macos spanish depot
+setManifestid(255694, "2109865441114142873", 2)
+addappid(255695, 1, "ed2b356a07109ab3b80763f52d1355f854304819121431a601bdc62e552b0683")  -- GRID 2 macos japanese depot
+setManifestid(255695, "3182780727838791868", 2)
+addappid(255696, 1, "6fa1fbe918b6f45ab291a70751458945581dcb1c9bf54da63954c94e17d39c47")  -- GRID 2 macos polish depot
+setManifestid(255696, "2257513078154989148", 2)
+addappid(255697, 1, "89f85e3c31c2b27ae1d95879993ff4f832a71474d41bcb6d3a84fb469fcdc045")  -- GRID 2 macos brazilian depot
+setManifestid(255697, "3927125925847440468", 5)
