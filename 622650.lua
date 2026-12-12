@@ -7,8 +7,3 @@ addappid(622653,0,"32f8523448cd804dbdb79f690000a9a39ec66e90f2b4b8db6dee433092a4a
 setManifestid(622653,"8875080210494677398")
 addappid(622654,0,"b05fea5e1e495e4c071fee38d3d800ab0c2bc123fbfc9609da2bf49f614ac42e")
 setManifestid(622654,"779084498159863616")
-
---[[
-This file Generated using fares.top Website 
------> join discord Server : https://discord.gg/steamgames 
-]]
