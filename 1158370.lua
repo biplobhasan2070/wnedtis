@@ -1,3 +1,14 @@
+-- Downloaded via ManifestHub Lua Generator
+-- Site: https://manifesthub.uk
+-- Telegram: @manifesthab
+-- Date: 2026-12-12 11:54:48
+-- Game: Aragami 2
+-- AppID: 1158370
+-- DLCs Added: 1 (0 keyless, 1 keyed, 0 keyed-missing-key)
+-- Depots Added: 1
+-- Manifests: 2
+-- Source: Local Generation
+
 addappid(1158370)
 
 -- DLC (1)
