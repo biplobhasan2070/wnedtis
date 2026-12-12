@@ -1,0 +1,22 @@
+-- Downloaded via ManifestHub Lua Generator
+-- Site: https://manifesthub.uk
+-- Telegram: @manifesthab
+-- Date: 2026-12-12 15:31:33
+-- Game: 主播之心
+-- AppID: 3562530
+-- DLCs Added: 0 (0 keyless, 0 keyed, 0 keyed-missing-key)
+-- Depots Added: 4
+-- Manifests: 4
+-- Source: Local Generation
+
+addappid(3562530)
+
+-- Depots with known keys (4)
+addappid(3562531, 1, "d482b3a57c0ee88ebad19f82c9786d6e6b9b3e9cda42465c9949afd5517b9fdb")  -- 主播之心 windows depot
+setManifestid(3562531, "6745345482013875014", 325059858)
+addappid(3562532, 1, "f8ac6abfeedac6ccfed3633fd00b5566f99d59959800c6601c1db04728508d8d")  -- 主播之心 windows depot
+setManifestid(3562532, "6414297668449590645", 1808075601)
+addappid(3562533, 1, "9b152945f6b5bf942e87860556df53d10a40d6a24c30881553571171cd5fd4e5")  -- 主播之心 windows depot
+setManifestid(3562533, "6804411021134696060", 4468821)
+addappid(3562534, 1, "c73113d412c0a05e421d5430ecc9bc25254e1cd6f513fe95ba0939680cddd533")  -- 主播之心 Depot 3562534
+setManifestid(3562534, "237087048085646399", 60360395025)
