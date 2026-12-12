@@ -1,0 +1,67 @@
+-- Downloaded via ManifestHub Lua Generator
+-- Site: https://manifesthub.uk
+-- Telegram: @manifesthab
+-- Date: 2026-12-12 13:29:56
+-- Game: The Sims™ 3
+-- AppID: 47890
+-- DLCs Added: 25 (3 keyless, 22 keyed, 0 keyed-missing-key)
+-- Depots Added: 2
+-- Manifests: 24
+-- Source: Local Generation
+
+addappid(47890, 1, "f47087b828b9f37dfb17a65180ace99a7245b4f2548df78b518697688a05051e")
+
+-- DLC (25)
+addappid(47892, 1, "db70a0bfcbf2a1e84434a40fa385baa20892ad05229ebc57dd8c2ac349fe01f2")  -- The Sims(TM) 3 World Adventures
+setManifestid(47892, "5210990044831934212", 3632535368)
+addappid(47893, 1, "b93c02b316f310c5711e1b88cdf72b7371b5b342cec7f2b489d6de9884f3cf19")  -- The Sims(TM) 3 Ambitions
+setManifestid(47893, "1383601199894519430", 2541604809)
+addappid(47894, 1, "b8c17fb0403da429d459e6e24f7f0c2dc139e905dfa70e4a41e6fc719fde1ee3")  -- The Sims(TM) 3 Late Night
+setManifestid(47894, "5712783841505770475", 2459229041)
+addappid(47895, 1, "6a6b33263ab86068a8a77e362b93baabbe30ad4b13fbcc55ab8b42a44411fff4")  -- The Sims(TM) 3 High-End Loft Stuff
+setManifestid(47895, "8690491428650273709", 197544050)
+addappid(47896, 1, "49e7dc28acd1b79e90a824e5ff4db2afef37c8f81ab545cd7a9fa1eb82c8b1dd")  -- The Sims(TM) 3 Fast Lane Stuff
+setManifestid(47896, "1815991579821947356", 161740623)
+addappid(47897, 1, "508fd7f6a6e9a2b65c685a6eebc658358825d86b1b2321b5e4a4ccf0323dceb8")  -- The Sims(TM) 3 Outdoor Living Stuff
+setManifestid(47897, "7385800270121409409", 116819865)
+addappid(47898, 1, "a71b99a9207b0c52368e5593ab20265e21687b2b77ec7cb3c177f14e8957584a")  -- The Sims(TM) 3 Generations
+setManifestid(47898, "2816072955094907546", 1009752796)
+addappid(47899, 1, "21f7377312b7512d37a49845730960ea9c463414f0908c3c359a782057f8d5f2")  -- The Sims(TM) 3 Town Life Stuff
+setManifestid(47899, "1519651747507852766", 119808372)
+addappid(47930, 1, "2ac9e2a0f0cd913a0beda53cf06c129567470287b5867923ba01bbbf8f5f5137")  -- The Sims™ 3 Pets
+setManifestid(47930, "4192738063127107487", 3349830237)
+addappid(47931, 1, "bb01ec270d7c9a2dfabdcc2b302b57eccdc692f27d31e45016d54b443104c869")  -- The Sims(TM) 3 Master Suite Stuff
+setManifestid(47931, "8578941594536965640", 100500654)
+addappid(47932, 1, "8b4a6891ac0a51a8b4114b4b5e2d3a9a87b6f7a652a55836cec952c47a1d6c53")  -- The Sims(TM) 3 Showtime
+setManifestid(47932, "3209310309147485782", 2991302703)
+addappid(47933, 1, "5e35e7d0cef6a5ec568701ec2762219c639cb65b979a2747b6c0f431ac384335")  -- Sims 3 Showtime Standard Key
+setManifestid(47933, "4137894498034652142", 498)
+addappid(47934, 1, "390d9b2de5bdd04ec3de9cd32aca8fee521855e1f0fcc0b67407b0397e2417aa")  -- Sims 3 Showtime Collectors Key
+setManifestid(47934, "1225643595751997760", 498)
+addappid(47935)
+addappid(47936)
+addappid(223590)
+addappid(223591, 1, "351cb512187b892df16ef53e31415041e76b6197808fbd0231acfc14378c3983")  -- The Sims 3: Katy Perry’s Sweet Treats
+setManifestid(223591, "8531534622214638606", 127670379)
+addappid(223592, 1, "61fe3b561e9887e3c4c58b8c9a41f44dfc3dd00ce084bea2da46d9c2bd612fc7")  -- The Sims 3: Diesel Stuff
+setManifestid(223592, "4103626455141543917", 87873139)
+addappid(223593, 1, "d076a0b23a85d0ab0103a821813f17fabcc799b39b8c3feddfcb58ec7e9bd020")  -- The Sims 3: Supernatural
+setManifestid(223593, "5165165866507747385", 2346551286)
+addappid(223594, 1, "47e6c00c02d338af15bd2e61860e06d3dfe15f8e621d4670d4eaddb44b5c6378")  -- The Sims 3: Seasons
+setManifestid(223594, "748761765483127845", 1053296031)
+addappid(223595, 1, "06c3554d775af55fba77a3a757f267ab7af0adf10e41e8c59bbaba285daabd89")  -- The Sims 3 70s, 80s, & 90s Stuff
+setManifestid(223595, "4294534884160303553", 118481092)
+addappid(223597, 1, "eb63b6cf434e8cd303653555d7bd13d272a71dde0cb2f0d67d3b6815f8ed5950")  -- The Sims 3: University Life
+setManifestid(223597, "9094751074353643994", 2137920535)
+addappid(223598, 1, "79e6a9fe983dc014ccceb599961eece10450258aef66b3904fbe339faf628bff")  -- Sims 3: Island Paradise
+setManifestid(223598, "8828328589406509932", 1840383033)
+addappid(249180, 1, "25461e4c60918d3e35cd458841067298504c2b0c9fac074fe90adce00bcbdd9d")  -- The Sims 3 - Into the Future
+setManifestid(249180, "8006096104699758003", 2130356668)
+addappid(249181, 1, "a78d4298d959bb74b2b19ce2bf157f1188f3d8ab729bbb0c069d6ddebf8656b5")  -- The Sims 3 - Movie Stuff
+setManifestid(249181, "330202481147075394", 270812874)
+
+-- Depots with known keys (2)
+addappid(47891, 1, "ce9076947fda1deda2c759d3bca13ae69c9b63851058859691955ba5793bea33")  -- The Sims™ 3 Depot 47891
+setManifestid(47891, "6449742215339092050", 7714359412)
+addappid(47937, 1, "a52d9b413b5336854bb6c392669c5cb3a2784bdfea0c55fc18d2c18d339191cb")  -- The Sims™ 3 Depot 47937
+setManifestid(47937, "8475364932992983050", 48056578)
