@@ -1,0 +1,77 @@
+-- Downloaded via ManifestHub Lua Generator
+-- Site: https://manifesthub.uk
+-- Telegram: @manifesthab
+-- Date: 2026-12-12 14:40:32
+-- Game: EA SPORTS™ FIFA 21
+-- AppID: 1313860
+-- DLCs Added: 17 (17 keyless, 0 keyed, 0 keyed-missing-key)
+-- Depots Added: 22
+-- Manifests: 22
+-- Source: Local Generation
+
+addappid(1313860, 1, "533d593b9afe6707a59ba907c55201c6c590d2f613b7d0884b652161636262fe")
+
+-- DLC (17)
+addappid(1332680)
+addappid(1332681)
+addappid(1332682)
+addappid(1332683)
+addappid(1332684)
+addappid(1332685)
+addappid(1332686)
+addappid(1332687)
+addappid(1342710)
+addappid(1342711)
+addappid(1342712)
+addappid(1342713)
+addappid(1383800)
+addappid(1383801)
+addappid(1383802)
+addappid(1383803)
+addappid(1383804)  -- EA SPORTS™ FIFA 21 Standard Edition - Key
+
+-- Depots with known keys (22)
+addappid(1313861, 1, "bdb8cd04893675b1839374668f950b26586f220bc03c0f6f36d8bc9d88ead013")  -- EA SPORTS™ FIFA 21 Depot 1313861
+setManifestid(1313861, "735211253194835338", 41348720940)
+addappid(1313862, 1, "a7309d49fd59e78d18dae998d7a9827ab3c84232aedc54928bcfed73077f20d1")  -- EA SPORTS™ FIFA 21 english depot
+setManifestid(1313862, "7345734276839701367", 1904866729)
+addappid(1313863, 1, "c7a9a827befef3f02aa343c620154b33807a4366b2bf8ea9c77cb477690c0821")  -- EA SPORTS™ FIFA 21 brazilian depot
+setManifestid(1313863, "5860931139454185871", 1304735579)
+addappid(1313864, 1, "84d921ef9412d6a39ae8b47143bd1c85f8fbb84108e0950f9d3194b3c6964a02")  -- EA SPORTS™ FIFA 21 german depot
+setManifestid(1313864, "2281277289194893822", 1540130599)
+addappid(1313865, 1, "8f73510bf8e47b5841cd2f5b9f990fd8df3220dcd2b707e11d2b1111e986e45a")  -- EA SPORTS™ FIFA 21 spanish depot
+setManifestid(1313865, "3717969891056792649", 1604573447)
+addappid(1313866, 1, "6204ae90608e1233c8e406b3ca5ba1f40cfa3944a22dfa6ae83c37ed0fe7416e")  -- EA SPORTS™ FIFA 21 french depot
+setManifestid(1313866, "8114265537477889578", 1497264911)
+addappid(1313867, 1, "5f19e115fb21f4606ccc3f71817d912ed53b8fe80cfd745456a0fbccf6b241cd")  -- EA SPORTS™ FIFA 21 italian depot
+setManifestid(1313867, "5468392395881553522", 1627134444)
+addappid(1313868, 1, "a9f7194145eace97d5805870a7518d03e4979c60cd40f6b4c1a81d8d7056a1d1")  -- EA SPORTS™ FIFA 21 latam depot
+setManifestid(1313868, "1752972118921977116", 1560566895)
+addappid(1313869, 1, "9f3b69af3e8818a3d290b4ff7e8235c0459dcc861aa70df9e62a15c62daf982e")  -- EA SPORTS™ FIFA 21 dutch depot
+setManifestid(1313869, "6020428640903447270", 1436654336)
+addappid(1332688, 1, "71169eb7d16aed2fb8ec73f31e439ee2ad31d3e4154cde57924c7306ca94128f")  -- EA SPORTS™ FIFA 21 polish depot
+setManifestid(1332688, "4720706990089659914", 1673524054)
+addappid(1332689, 1, "3ef2f0bd240eb4dcea3960d574bb6baf5fdec26e600792729ab2dec67b006206")  -- EA SPORTS™ FIFA 21 russian depot
+setManifestid(1332689, "9030858894053928539", 1493359402)
+addappid(1337620, 1, "0f1d51368e98b77b38a28860fb94816a8734e573b2458a431f966336cff3a3c3")  -- EA SPORTS™ FIFA 21 arabic depot
+setManifestid(1337620, "8284538885615749993", 1597590145)
+addappid(1337621, 1, "b015abf46f3745677fa5b11d05436497b32dbb1774fe281ecb8fc94c7b679a3c")  -- EA SPORTS™ FIFA 21 czech depot
+setManifestid(1337621, "4746081732733352543", 1904896698)
+addappid(1337622, 1, "55ab2c1c7cee7a3fd3b98929f6a5d6fecf74f2a031dbe142a92646997fe80216")  -- EA SPORTS™ FIFA 21 danish depot
+setManifestid(1337622, "1641295312250270697", 1904885939)
+addappid(1337623, 1, "8439f4eb0e2cb6b00383ffe561e5b72aaf09954980726ecf50f3a3656da9fca0")  -- EA SPORTS™ FIFA 21 norwegian depot
+setManifestid(1337623, "7766524550990012355", 1904882412)
+addappid(1337624, 1, "c42e6db5ab44113a4f82b5e19a2fc00e4010ba592aacd56e4511299f3266c66a")  -- EA SPORTS™ FIFA 21 portuguese depot
+setManifestid(1337624, "4296010926841406621", 1904898764)
+addappid(1337625, 1, "fdac549a59b939af8230b532845941126d4597ab6b67fa2cb4d9e6f9ecbfce37")  -- EA SPORTS™ FIFA 21 tchinese depot
+setManifestid(1337625, "6254126031044934959", 1904889381)
+addappid(1337626, 1, "055f1d5367224ac0066b09cdf85f148a39031a50a9e998d62ece3a9b00b65176")  -- EA SPORTS™ FIFA 21 schinese depot
+setManifestid(1337626, "1899015698409443937", 1135717622)
+addappid(1337627, 1, "0642ac2502f7d88a5df6ed6fe3b326939fdaf289482f42c3dd08e98bb1f6ea17")  -- EA SPORTS™ FIFA 21 swedish depot
+setManifestid(1337627, "3020144562985351660", 1904886326)
+addappid(1337628, 1, "0597c1355a1da8a8b7b27703918ca72339c6151dfc8fcc05e0fef04db398c561")  -- EA SPORTS™ FIFA 21 turkish depot
+setManifestid(1337628, "9193058010545215276", 1904898815)
+addappid(1337629, 1, "4ad85931e917bdc7899e1e1ccdde7f3a7b1dc1bdd23aee2b189b1c5fadf41f54")  -- EA SPORTS™ FIFA 21 japanese depot
+setManifestid(1337629, "6189003242710428968", 1432993338)
+addappid(1337630, 1, "cc9518550ca2467650177949e714e993d5c5140a39f1bbb0fb46ff6e5c81e19b")  -- EA SPORTS™ FIFA 21 koreana depot
+setManifestid(1337630, "1469596790633305795", 1905168893)
