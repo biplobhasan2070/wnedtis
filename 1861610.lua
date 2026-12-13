@@ -1,0 +1,16 @@
+-- Downloaded via ManifestHub Lua Generator
+-- Site: https://manifesthub.uk
+-- Telegram: @manifesthab
+-- Date: 2026-12-12 14:55:58
+-- Game: Endorphin Vice
+-- AppID: 1861610
+-- DLCs Added: 0 (0 keyless, 0 keyed, 0 keyed-missing-key)
+-- Depots Added: 1
+-- Manifests: 1
+-- Source: Local Generation
+
+addappid(1861610, 1, "9653b3b514d659609defd2e9ce439285796905666b1736c08e42880e533c0bea")
+
+-- Depots with known keys (1)
+addappid(1861611, 1, "7489182c47f6a761d23386980f67532ee1b2d6b49a6ed40c3d5de146c142e7a4")  -- Endorphin Vice windows 64 depot
+setManifestid(1861611, "4344453390840869815", 17328662542)
