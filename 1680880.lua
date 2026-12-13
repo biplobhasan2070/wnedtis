@@ -1,0 +1,9 @@
+addappid(1680880)
+addappid(1819222)
+addappid(1680881,0,"3a714f498834b6b17b15fd1864da4a1158074207edbc8e94912f7412adac8f70")
+setManifestid(1680881,"5493273567344763437")
+
+--[[
+This file Generated using fares.top Website 
+-----> join discord Server : https://discord.gg/steamgames 
+]]
