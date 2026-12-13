@@ -1,0 +1,22 @@
+-- Downloaded via ManifestHub Lua Generator
+-- Site: https://manifesthub.uk
+-- Telegram: @manifesthab
+-- Date: 2026-12-12 14:30:34
+-- Game: NieR Replicant™ ver.1.22474487139...
+-- AppID: 1113560
+-- DLCs Added: 2 (1 keyless, 1 keyed, 0 keyed-missing-key)
+-- Depots Added: 2
+-- Manifests: 3
+-- Source: Local Generation
+
+addappid(1113560, 1, "22f756f649158815c93c2b7cfe8ed95936e7d72ce000a1ec927a39d50c99cd18")
+
+-- DLC (2)
+addappid(1408390, 1, "30f495faf8482a92d1ec6e2338de1579fa4ee5d2b49f793de32254466c169aa6")  -- NieR Replicant 4 YoRHa
+setManifestid(1408390, "2190712455577141025", 1328690235)
+addappid(1565100)  -- NieR Replicant Mini OST & Wallpapers
+
+-- Depots with known keys (2)
+addappid(1113561, 1, "a8237e96d9b70952bee1f0bc216c2148ba663ef656ca44d6e2057878f4494eb3")  -- NieR Replicant™ ver.1.22474487139... windows 64 depot
+setManifestid(1113561, "2447286908863323105", 25589933446)
+-- 1408390 NieR Replicant 4 YoRHa ow shit we don't have the keys yet XD
