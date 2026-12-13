@@ -1,0 +1,48 @@
+-- Downloaded via ManifestHub Lua Generator
+-- Site: https://manifesthub.uk
+-- Telegram: @manifesthab
+-- Date: 2026-12-12 14:17:12
+-- Game: PRO EVOLUTION SOCCER 2019
+-- AppID: 770240
+-- DLCs Added: 0 (0 keyless, 0 keyed, 0 keyed-missing-key)
+-- Depots Added: 17
+-- Manifests: 17
+-- Source: Local Generation
+
+addappid(770240)
+
+-- Depots with known keys (17)
+addappid(770241, 1, "de21727fc5728339910536951fb075d1cc4fd044977c68e86a8895bb37685477")  -- PRO EVOLUTION SOCCER 2019 windows 64 depot
+setManifestid(770241, "629289083904571451", 26090434714)
+addappid(770242, 1, "03c67ed06f82632d2c1a8e4035c229bae84ca90d87f10c129a0d40cc3b6a264c")  -- PRO EVOLUTION SOCCER 2019 windows 64 english depot
+setManifestid(770242, "2648727867640735017", 1694766626)
+addappid(770243, 1, "c6b3f4ddce68648d7f1a1a73cf19d1ad01ace8b39225f4167cf1794936e024e3")  -- PRO EVOLUTION SOCCER 2019 windows 64 swedish depot
+setManifestid(770243, "587397024799398077", 731062383)
+addappid(770244, 1, "8f7c2f41c95462c6eada4b514a6edf29c502bb9ba96c773e4b9199a6f0fdff20")  -- PRO EVOLUTION SOCCER 2019 windows 64 french depot
+setManifestid(770244, "443703171774079449", 632765755)
+addappid(770245, 1, "9823fa11ca351a18b3773c45ca7235b2150379a570f020b71c8019cecacb5b54")  -- PRO EVOLUTION SOCCER 2019 windows 64 german depot
+setManifestid(770245, "7308372314570081442", 734236456)
+addappid(770246, 1, "94a2395ec0df1a115a0dc2d6034da393e5687cf095a77afe88dc5f2b553eabb7")  -- PRO EVOLUTION SOCCER 2019 windows 64 italian depot
+setManifestid(770246, "675514450983790049", 657039825)
+addappid(770247, 1, "74fb12fadaf27bf52abdfd91651ae5761ba15d972c33b1df1a67b599977d2abd")  -- PRO EVOLUTION SOCCER 2019 windows 64 dutch depot
+setManifestid(770247, "3266798671147817589", 731080311)
+addappid(770248, 1, "593fdd0ac372abbbabda6d03e59af4ed6b34bc0571da3f3161a7387395f51273")  -- PRO EVOLUTION SOCCER 2019 windows 64 turkish depot
+setManifestid(770248, "2365460707510473899", 731086279)
+addappid(770249, 1, "d9d4dfbadede8bffcac36861077dcbd13408126e84b6120360921ca7b193def1")  -- PRO EVOLUTION SOCCER 2019 windows 64 russian depot
+setManifestid(770249, "807620893164860034", 731162798)
+addappid(783350, 1, "1b515635cf75cbe30b6106c79e46c2b6a759e5cb37731062f51fd8ff477a4dc5")  -- PRO EVOLUTION SOCCER 2019 windows 64 spanish depot
+setManifestid(783350, "3322991776852146285", 2454616401)
+addappid(783351, 1, "a453463a8e64b9d456fafc182fba2ebb183eb82b44447197b6ccfc0aad3ecdb8")  -- PRO EVOLUTION SOCCER 2019 windows 64 portuguese depot
+setManifestid(783351, "3311059386801561332", 575904852)
+addappid(783352, 1, "28ec8bf1b3742f7e2d09bc87d7000599726f9b336a0e005c760d10e6ab34960b")  -- PRO EVOLUTION SOCCER 2019 windows 64 arabic depot
+setManifestid(783352, "975450913262532573", 272133889)
+addappid(783353, 1, "a27afb1abd9b7902e4a00e2f5a7e46e666b99312a3b1090aaeb0fbd0b4c0824b")  -- PRO EVOLUTION SOCCER 2019 windows 64 greek depot
+setManifestid(783353, "5145899173754730589", 543713844)
+addappid(783354, 1, "95df6182632178810d332b0cfc3897279ba90132101e4bd21bb8b0913b523f52")  -- PRO EVOLUTION SOCCER 2019 windows 64 brazilian depot
+setManifestid(783354, "3787190090347482518", 1526481152)
+addappid(783355, 1, "9a7f1555b7ff2c3ab450ced08057bf95c5c305d58217c96f69ebdac0bc228648")  -- PRO EVOLUTION SOCCER 2019 windows 64 schinese depot
+setManifestid(783355, "6669566752882254817", 1643712899)
+addappid(783356, 1, "dae62fd4cca8f2615636cebb1ea764da05d8579f62e84e56da3bbd99dc75b170")  -- PRO EVOLUTION SOCCER 2019 windows 64 tchinese depot
+setManifestid(783356, "5342344040975967903", 1641704730)
+addappid(783357, 1, "44ba13e479402a1ad0eff6684f27b18ae9ac24b2a35fb1f411190bf9bcf9365c")  -- PRO EVOLUTION SOCCER 2019 windows 64 koreana depot
+setManifestid(783357, "2105996192967496563", 1725328547)
