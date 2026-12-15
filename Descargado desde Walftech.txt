@@ -1,0 +1,12 @@
+Descargado desde Walftech
+=========================
+
+Este paquete (.lua + manifests) fue entregado por Walftech (https://walftech.com).
+
+AppID: 5493880
+Fecha: 2026-12-01 16:47 UTC
+
+Copia los .manifest en la carpeta de depotcache de Steam y añade el .lua
+con tu herramienta habitual.
+
+Gracias por usar el Generador Walftech.
