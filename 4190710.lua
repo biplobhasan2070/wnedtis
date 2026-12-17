@@ -1,0 +1,20 @@
+-- Downloaded via ManifestHub Lua Generator
+-- Site: https://manifesthub.uk
+-- Telegram: @manifesthab
+-- Date: 2026-12-17 15:36:01
+-- Game: Shady job
+-- AppID: 4190710
+addappid(4190710)
+addappid(4190711, 1, "312d1450572416ca659b18285ffe122d0d6793f261d226d8172abdbc3babe22d")
+setManifestid(4190711, "6350317942236046976", 1185383600)
+addappid(4190712, 1, "56617ef1c9492833314504abff76b4189aed83d1c92e145d16d0cb6ba8e34d8a")
+setManifestid(4190712, "7969373894458676158", 1185379216)
+
+addappid(4911130)
+addappid(228989, 1, "ad69276eb476cf06c40312df7376d63deac0c838b9a2767005be8bb306ffb853")
+setManifestid(228989, "5753583882400741046", 25108528)
+addappid(228990, 1, "44d8c45ce229a11c4f231a3d2a350eaf80b0d69a8af938ec7ccca720f694b0e8")
+setManifestid(228990, "1829726630299308803", 100658080)
+addappid(4911131, 1, "db2945260876cb6cf1c0d6a26b7f84a987429dbe1e982d789e39d954d8d3dac2")
+setManifestid(4911131, "2650807222442313973", 1428142608)
+-- Join our Discord https://discord.gg/Xx2qdXCvKY
