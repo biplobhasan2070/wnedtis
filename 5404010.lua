@@ -1,7 +1,7 @@
 -- Downloaded via ManifestHub Lua Generator
 -- Site: https://manifesthub.uk
 -- Telegram: @manifesthab
--- Date: 2026-12-18 00:38:19
+-- Date: 2026-12-18 00:38:51
 -- Game: Cinderwake
 -- AppID: 5404010
 addappid(5404010)
