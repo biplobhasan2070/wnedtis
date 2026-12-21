@@ -1,0 +1,7 @@
+-- Website: https://steamtools.manifesthub.uk
+addappid(2060730)
+addappid(2060731, 1, "404634700032275318ef6cfbd4087083f5c05c2d78993120c2b92cd42382799c")
+setManifestid(2060731, "5381556348224325548", 583402304)
+addappid(2060732, 1, "84ff128acaf75b955027ebad618cde63224b7c31d122b488b59d97705c6f34f9")
+setManifestid(2060732, "8534746031518228353", 560561392)
+-- Discord: https://discord.gg/Xx2qdXCvKY
