@@ -1,0 +1,14 @@
+-- Downloaded via ManifestHub Lua Generator
+-- Site: https://manifesthub.uk
+-- Telegram: @manifesthab
+-- Date: 2026-12-22 09:39:27
+-- Game: Milki Delivery
+-- AppID: 4259360
+addappid(4259360, 1, "1072522adc18b3caee0e28ea941012be6467f4deafb3045db9005b7fb51f355d")
+addappid(4259361, 1, "9e207e62009a4e6b3292582803e892804c0532d459715a867ff1063e6b0513ee")
+setManifestid(4259361, "6359480411511225329", 181389488)
+addappid(4259362, 1, "f223107cacd160ae9b53179ae772e39a30629cd96433860217f51fd27f6a30ec")
+setManifestid(4259362, "6711534236420235200", 179431888)
+addappid(4259363, 1, "a5d9187fbb6a8a0e4376ead593f1d0a7c0bb8a1b96647be4be51a4bb7bc0011d")
+setManifestid(4259363, "319106853020722766", 189219824)
+-- Join our Discord https://discord.gg/Xx2qdXCvKY
