@@ -1,0 +1,18 @@
+-- Downloaded via ManifestHub Lua Generator
+-- Site: https://manifesthub.uk
+-- Telegram: @manifesthab
+-- Date: 2026-12-24 04:00:33
+-- Game: Terra Nova: Strike Force Centauri
+-- AppID: 368600
+addappid(368600)
+addappid(368601, 1, "e6f1e53d82c270183ea14619babbd1751856ee4b2b8b2fb7db50bd2f33dc9c41")
+setManifestid(368601, "6755705443751822751", 207397792)
+addappid(368602, 1, "4e514f7467864a9c7a7a0ab3cfcbcc9dae28cbbad567547f94a588ec0ad27685")
+setManifestid(368602, "385471139667425845", 7068512)
+addappid(368603, 1, "5db9cebe8600f0c1ff16d889765de1e918b96441183fc2758c873b93d233e15e")
+setManifestid(368603, "4244729205005613352", 8839472)
+addappid(368604, 1, "ae30d00e4a47ed95e6ebc856cc217dc262484a317e950d4e852a0dc713ea232d")
+setManifestid(368604, "4815103462067070602", 5314768)
+addappid(368605, 1, "c77e82dbdccb0785ff385569ae6327e80239fb3cefd3a5c1d66136feb18a79e5")
+setManifestid(368605, "1477297501789344090", 683905632)
+-- Join our Discord https://discord.gg/Xx2qdXCvKY
