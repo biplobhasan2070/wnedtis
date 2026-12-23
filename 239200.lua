@@ -1,0 +1,19 @@
+-- Downloaded via ManifestHub Lua Generator
+-- Site: https://manifesthub.uk
+-- Telegram: @manifesthab
+-- Date: 2026-12-24 03:20:08
+-- Game: Amnesia: A Machine for Pigs
+-- AppID: 239200
+addappid(239200, 1, "756331d801e55aa4af0b2022a21655dc89d97cf42bd2494f628f9a1ef376630d")
+addappid(239201, 1, "56e3256bf209f382a31c67bc688a43d3d203c7b1b1289fad2e5518f58974891f")
+setManifestid(239201, "614456093341452015", 2601877616)
+addappid(239202, 1, "5870b1b7eb3f9dcd3568eceab68885ffd08a8d3deec0aaa31212bcb3cb5a93f6")
+setManifestid(239202, "3733787625631523480", 11342736)
+addappid(239203, 1, "dcaea671d793d501ce7770f1e05d6d31a08ea85ff75bbd8282ade4b682570e47")
+setManifestid(239203, "1869661293991043591", 9733712)
+addappid(239204, 1, "eb19a2500fc55eb42480e6561c0c9032a457ad99100053ac7f85d78f557e3e69")
+setManifestid(239204, "170160094327842318", 37568704)
+
+addappid(228983, 1, "77c8e812cd79e67e2d376721253ebb07e06b3646f05671c6c9517b27be14734b")
+setManifestid(228983, "8124929965194586177", 19214528)
+-- Join our Discord https://discord.gg/Xx2qdXCvKY
