@@ -1,11 +1,24 @@
--- Website: https://steamtools.manifesthub.uk
-addappid(3375780, 1, "bb69428a93f3a7b88b803606d3061e0173fd3df42eaefa124db7523106f43120")
+-- Downloaded via ManifestHub Lua Generator
+-- Site: https://manifesthub.uk
+-- Telegram: @manifesthab
+-- Date: 2026-12-24 04:10:21
+-- Game: Trails in the Sky 1st Chapter
+-- AppID: 3375780
+addappid(3375780)
 addappid(3375781, 1, "0f58b913db9e8303b7b0c78189e19de2f24e51201fc03f457c0f0901c17db7e6")
-setManifestid(3375781, "265586257494806087", 34649900651)
+setManifestid(3375781, "3249638508130252673", 18777521376)
+
 addappid(228989, 1, "ad69276eb476cf06c40312df7376d63deac0c838b9a2767005be8bb306ffb853")
-setManifestid(228989, "5753583882400741046", 25674515)
+setManifestid(228989, "5753583882400741046", 25108528)
 addappid(228990, 1, "44d8c45ce229a11c4f231a3d2a350eaf80b0d69a8af938ec7ccca720f694b0e8")
-setManifestid(228990, "1829726630299308803", 102931551)
+setManifestid(228990, "1829726630299308803", 100658080)
+addappid(3888120)
+addappid(3888130)
+addappid(3888140)
+addappid(3888150)
+addappid(3888160)
+addappid(3888170)
+addappid(3888180)
 addappid(3888320)
 addappid(3888330)
 addappid(3888340)
@@ -74,4 +87,4 @@ addappid(3889390)
 addappid(3889400)
 addappid(3889410)
 addappid(4014990)
--- Discord: https://discord.gg/Xx2qdXCvKY
+-- Join our Discord https://discord.gg/Xx2qdXCvKY
