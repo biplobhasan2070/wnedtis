@@ -1,0 +1,48 @@
+-- Downloaded via ManifestHub Lua Generator
+-- Site: https://manifesthub.uk
+-- Telegram: @manifesthab
+-- Date: 2026-12-24 21:08:08
+-- Game: Command: Modern Operations
+-- AppID: 1076160
+addappid(1076160, 1, "6776ff97399d0a2139ca691c4d9e166e010135a8daa679b1847c2d76781148b1")
+addappid(1076161, 1, "7382251e4b0b939ed609909546aa5b1f2eba470796291b9b7a586fc7be38612d")
+setManifestid(1076161, "7551475499209076324", 29214677536)
+addappid(1076162, 1, "180fe6de8201be6c1ab969105660e0ecd48339b08119cbf85b0dd48096faee67")
+setManifestid(1076162, "4493840490490385263", 191796720)
+
+addappid(228989, 1, "ad69276eb476cf06c40312df7376d63deac0c838b9a2767005be8bb306ffb853")
+setManifestid(228989, "5753583882400741046", 25108528)
+addappid(228990, 1, "44d8c45ce229a11c4f231a3d2a350eaf80b0d69a8af938ec7ccca720f694b0e8")
+setManifestid(228990, "1829726630299308803", 100658080)
+addappid(229002, 1, "f95e8545cfe871c330a483b25520ba7ed3750d21b9a51791ff0f0ed0dae33738")
+setManifestid(229002, "7260605429366465749", 50365280)
+addappid(229007, 1, "eba9fa9ff4f811929c119074450f49f739113bcae9317ded9bea262aa21ec58d")
+setManifestid(229007, "4477590687906973371", 118846656)
+addappid(1178900)
+addappid(1182290)
+addappid(1182291)
+addappid(1182292)
+addappid(1182293)
+addappid(1182294)
+addappid(1182300)
+addappid(1182301)
+addappid(1182302)
+addappid(1182303)
+addappid(1182304)
+addappid(1182305)
+addappid(1182306)
+addappid(1182307)
+addappid(1182308)
+addappid(1182309)
+addappid(1228660)
+addappid(1309690)
+addappid(1438050)
+addappid(1594140)
+addappid(1712070)
+addappid(2141010)
+addappid(2306370)
+addappid(2516830)
+addappid(2516840)
+addappid(2676020)
+addappid(3979120)
+-- Join our Discord https://discord.gg/Xx2qdXCvKY
