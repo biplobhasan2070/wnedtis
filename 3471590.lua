@@ -1,0 +1,24 @@
+-- Downloaded via ManifestHub Lua Generator
+-- Site: https://manifesthub.uk
+-- Telegram: @manifesthab
+-- Date: 2026-12-24 08:03:19
+-- Game: Coffee & Boobs
+-- AppID: 3471590
+addappid(3471590)
+addappid(3471591, 1, "1e645a28773a20dd3cdb79845dc0347330707bdc8f69b5295ff23b62f1b14f71")
+setManifestid(3471591, "8275265931448304868", 2105675136)
+
+addappid(3596480)
+addappid(3596481, 1, "61bc8207afb976baea15a821f661fd58c8a1e54bf85a6d5a7fd5f2255c9c985c")
+setManifestid(3596481, "2787936579568131608", 16803872)
+addappid(3596482, 1, "87d02071e92ae98d73428cbdb3b52da6ede4a8855ee12846ff779a600e0e37c9")
+setManifestid(3596482, "5596307567343416496", 181590080)
+
+addappid(3596490, 1, "a462e16bd2cd531eb492662d2271359a027603846e00b1e529ca3cf14773de78")
+setManifestid(3596490, "4625368423074905169", 70520000)
+
+addappid(3596500, 1, "1b6f0256a913f3905de0ac2018bfcd862b70547dda9376018d83c2f575de081e")
+setManifestid(3596500, "6295378276476797429", 280593264)
+addappid(3816810)
+addappid(4033030)
+-- Join our Discord https://discord.gg/Xx2qdXCvKY
