@@ -1,0 +1,10 @@
+-- Downloaded via ManifestHub Lua Generator
+-- Site: https://manifesthub.uk
+-- Telegram: @manifesthab
+-- Date: 2026-12-24 20:16:05
+-- Game: Prop Hunt
+-- AppID: 1509230
+addappid(1509230)
+addappid(1509231, 1, "1129e55d7d0e2e4ff82133e0ada1525bafad3607f85deb67a3a9980590ade596")
+setManifestid(1509231, "5220177792402141612", 6153075600)
+-- Join our Discord https://discord.gg/Xx2qdXCvKY
