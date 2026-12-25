@@ -1,0 +1,14 @@
+-- Downloaded via ManifestHub Lua Generator
+-- Site: https://manifesthub.uk
+-- Telegram: @manifesthab
+-- Date: 2026-12-25 13:37:40
+-- Game: Pacific General
+-- AppID: 1741130
+addappid(1741130)
+addappid(1741131, 1, "3292e5cab8aecb1fbd1d21cb6337198f81c348e14fadac562080c2609709a438")
+setManifestid(1741131, "4481605698012315845", 46053872)
+addappid(1741132, 1, "53f1b08a79b28db7fef2595da0302054e25f736d291d9ace6d1e7d3ccb850823")
+setManifestid(1741132, "3324212050989567962", 49101088)
+addappid(1741133, 1, "3d243c283fe29b7e9a9973f1f74040f715bb7e4ed7fc00dd06f054b36efac12d")
+setManifestid(1741133, "3258566819777301869", 360464736)
+-- Join our Discord https://discord.gg/Xx2qdXCvKY
