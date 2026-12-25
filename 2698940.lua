@@ -1,19 +1,17 @@
 -- Downloaded via ManifestHub Lua Generator
 -- Site: https://manifesthub.uk
 -- Telegram: @manifesthab
--- Date: 2026-12-12 15:21:45
+-- Date: 2026-12-25 23:47:45
 -- Game: The Crew Motorfest
 -- AppID: 2698940
--- DLCs Added: 54 (54 keyless, 0 keyed, 0 keyed-missing-key)
--- Depots Added: 1
--- Manifests: 1
--- Source: Local Generation
-
 addappid(2698940, 1, "0dc63a9c4ead3fdb3ad467c3c1dbbbac237f51ae9d1532ce1ceac086107d4da8")
+addappid(2698941, 1, "d883429e0c229f4e0634265ea029ccf4200bf0a6d171047809fab73ae807ba8c")
+setManifestid(2698941, "9202952830123017932", 82870515776)
 
--- DLC (54)
+addappid(1716751, 1, "84780b728a23b1dabbe8b064807ccd3dbd40c67139ed569101104a418c581675")
+setManifestid(1716751, "736551797744489506", 263025104)
 addappid(2716050)
-addappid(2805000)  -- Depot 2805000
+addappid(2805000)
 addappid(2805010)
 addappid(2849030)
 addappid(2849040)
@@ -54,19 +52,8 @@ addappid(4670570)
 addappid(4670580)
 addappid(4670590)
 addappid(4670600)
-addappid(4921940)
-addappid(4921950)
-addappid(4921960)
-addappid(4921970)
-addappid(4921980)
-addappid(4921990)
 addappid(4922000)
-addappid(4922010)
 addappid(4922020)
-addappid(4922030)
 addappid(5187850)
 addappid(5187870)
-
--- Depots with known keys (1)
-addappid(2698941, 1, "d883429e0c229f4e0634265ea029ccf4200bf0a6d171047809fab73ae807ba8c")  -- The Crew Motorfest - Demo Depot 2698941
-setManifestid(2698941, "9202952830123017932", 88687706014)
+-- Join our Discord https://discord.gg/Xx2qdXCvKY
