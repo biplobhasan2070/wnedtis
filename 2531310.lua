@@ -1,7 +1,7 @@
 -- Downloaded via ManifestHub Lua Generator
 -- Site: https://manifesthub.uk
 -- Telegram: @manifesthab
--- Date: 2026-12-25 22:41:08
+-- Date: 2026-12-26 03:23:29
 -- Game: The Last of Us™ Part II Remastered
 -- AppID: 2531310
 addappid(2531310, 1, "49f0a72cd4e9ccf4a37166311008ed867fe55dacd8fb669530d449c7acc9bfc1")
