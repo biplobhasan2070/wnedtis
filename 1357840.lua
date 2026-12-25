@@ -1,0 +1,21 @@
+-- Downloaded via ManifestHub Lua Generator
+-- Site: https://manifesthub.uk
+-- Telegram: @manifesthab
+-- Date: 2026-12-25 06:35:16
+-- Game: Salthe
+-- AppID: 1357840
+addappid(1357840, 1, "14454daf4dc978c98c8160bf4cb922d315a422471f1a59293410508e76e963b3")
+addappid(1357841, 1, "10a94d6b312d17d5d7dfb6f7e6ee35f77b4d4e2543407b8d97035a0d31186c74")
+setManifestid(1357841, "6299792818018044107", 2754383584)
+addappid(1357842, 1, "e2aed88e7411507c8cf394c3cac48d1bbc5a7d8aee452206f3402481b10f517e")
+setManifestid(1357842, "3488768465981026207", 251776)
+
+addappid(1368790)
+addappid(1368791, 1, "2e0c678bcc3cb1ca416bde79772135f212d4c9a2f19a94e63aa73dc4a1ec6e1e")
+setManifestid(1368791, "4425017893048929691", 24188192)
+addappid(1368792, 1, "6d18f2f167050201f459d2e4cdba6f0ed52ebbec36827cf077eb3ff878b40f9d")
+setManifestid(1368792, "4023468669019850588", 169341104)
+
+addappid(228990, 1, "44d8c45ce229a11c4f231a3d2a350eaf80b0d69a8af938ec7ccca720f694b0e8")
+setManifestid(228990, "1829726630299308803", 100658080)
+-- Join our Discord https://discord.gg/Xx2qdXCvKY
