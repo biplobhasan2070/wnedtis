@@ -1,0 +1,18 @@
+-- Downloaded via ManifestHub Lua Generator
+-- Site: https://manifesthub.uk
+-- Telegram: @manifesthab
+-- Date: 2026-12-26 05:22:09
+-- Game: Act of War: High Treason
+-- AppID: 9760
+addappid(9760)
+addappid(9761, 1, "035b67f68067696cd5b8724c61a9146ab1b61cf2e7aa37cbe75f9e35bbf3d79a")
+setManifestid(9761, "3905424225921098248", 2813199680)
+addappid(9762, 1, "38caee83fa8b9a77c34f86ccafeab3d09a026d3c0f3a06b63a31ce76499026e1")
+setManifestid(9762, "1982445713488165249", 0)
+addappid(9763, 1, "7279dfdfad398e373ec112b94d00029a5b778f906d3f98dda9ebfb33a86f791c")
+setManifestid(9763, "3993101735187285467", 0)
+addappid(9764, 1, "74f07a5062feb0249899aa60502a05c17d112800db395915cd90954d5540e5e0")
+setManifestid(9764, "5985911339871803352", 0)
+addappid(9765, 1, "c9c32a1f550e0df42179ceb932757fc5fd046133b45d61a636273bdab4ce12ac")
+setManifestid(9765, "4436112846552737136", 0)
+-- Join our Discord https://discord.gg/Xx2qdXCvKY
