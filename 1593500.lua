@@ -1,7 +1,7 @@
 -- Downloaded via ManifestHub Lua Generator
 -- Site: https://manifesthub.uk
 -- Telegram: @manifesthab
--- Date: 2026-12-25 21:22:41
+-- Date: 2026-12-26 00:57:19
 -- Game: God of War
 -- AppID: 1593500
 addappid(1593500, 1, "93b91503fb7aaf54f61ae3197cf1790f9889d142399e30f9bd439e7c6a7dc9f8")
