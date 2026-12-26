@@ -1,7 +1,7 @@
 -- Downloaded via ManifestHub Lua Generator
 -- Site: https://manifesthub.uk
 -- Telegram: @manifesthab
--- Date: 2026-12-26 18:26:32
+-- Date: 2026-12-26 19:48:02
 -- Game: Dota 2
 -- AppID: 570
 addappid(570, 1, "d1c0e5cee633870d25ece907f9836bb6005a09ac6442ac0228f3667ffca7ca78")
