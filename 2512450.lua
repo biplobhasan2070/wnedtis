@@ -1,0 +1,10 @@
+-- Downloaded via ManifestHub Lua Generator
+-- Site: https://manifesthub.uk
+-- Telegram: @manifesthab
+-- Date: 2026-12-26 14:04:55
+-- Game: SoulQuest
+-- AppID: 2512450
+addappid(2512450)
+addappid(2512451, 1, "8c0d4b93f033466e6f02a78300901e6612247a91af79d42b9dd0cf5b94b1835a")
+setManifestid(2512451, "7302156906986918258", 1020734384)
+-- Join our Discord https://discord.gg/Xx2qdXCvKY
