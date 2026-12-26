@@ -1,0 +1,24 @@
+-- Downloaded via ManifestHub Lua Generator
+-- Site: https://manifesthub.uk
+-- Telegram: @manifesthab
+-- Date: 2026-12-26 20:31:34
+-- Game: KuloNiku: Bowl Up!
+-- AppID: 3357960
+addappid(3357960)
+addappid(3357961, 1, "41063b5ba12ea1c0eccad05185cf132f3fcd41b3644350c5befbb95fb84831e7")
+setManifestid(3357961, "6054065035848798003", 767022544)
+addappid(3357962, 1, "a6d0f76a2bf8ca8fdfb4701e1c9f7f1044b2c323679684a22bedde0adad21e68")
+setManifestid(3357962, "8861273711211563476", 802532272)
+
+addappid(4338260)
+addappid(4338261, 1, "50e93356545cee16053d50a56bd3df92fe099a9872bfe0a5f2631cf6df08dd6e")
+setManifestid(4338261, "1322388447611390907", 111726064)
+addappid(4338262, 1, "c383c4a0117fb790fee9e2f180766460855ac82a889f18881177595fa5be67ab")
+setManifestid(4338262, "7694417098007357235", 361448208)
+
+addappid(4338290, 1, "a69565beed99a120a154851e248277eeecc74e003a75d4004616ad0db4ad0726")
+setManifestid(4338290, "2580728851850102583", 179588704)
+
+addappid(228988, 1, "1845444d5e2cfd0ae65ae4a8fedb6e2fbf776fcc5b913ab4ac461bc9a74f8358")
+setManifestid(228988, "6645201662696499616", 22411856)
+-- Join our Discord https://discord.gg/Xx2qdXCvKY
