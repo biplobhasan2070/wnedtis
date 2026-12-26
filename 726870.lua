@@ -1,0 +1,12 @@
+-- Downloaded via ManifestHub Lua Generator
+-- Site: https://manifesthub.uk
+-- Telegram: @manifesthab
+-- Date: 2026-12-27 01:16:36
+-- Game: Anchorhead
+-- AppID: 726870
+addappid(726870)
+addappid(726871, 1, "20c66db13e1b1d043ce93d9520be43f5e54034f67c3389307ce84729ae1d8606")
+setManifestid(726871, "4782638139077650631", 57728896)
+addappid(726872, 1, "521fbe41c92a7a5d08de9c978d8c52e12a1b73bf5fcf203a784c9dfdfd34cfcc")
+setManifestid(726872, "5489107431906782238", 51410320)
+-- Join our Discord https://discord.gg/Xx2qdXCvKY
