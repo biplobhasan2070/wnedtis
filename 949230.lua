@@ -1,7 +1,7 @@
 -- Downloaded via ManifestHub Lua Generator
 -- Site: https://manifesthub.uk
 -- Telegram: @manifesthab
--- Date: 2026-12-26 22:21:53
+-- Date: 2026-12-26 23:11:05
 -- Game: Cities: Skylines II
 -- AppID: 949230
 addappid(949230, 1, "2a4970e8d95903b25232f2b52969d28e3d67edd6f90b3b8105649ff5175c0322")
@@ -74,7 +74,7 @@ setManifestid(3725980, "8565216977284195441", 437126464)
 addappid(228988, 1, "1845444d5e2cfd0ae65ae4a8fedb6e2fbf776fcc5b913ab4ac461bc9a74f8358")
 setManifestid(228988, "6645201662696499616", 22411856)
 addappid(228989, 1, "ad69276eb476cf06c40312df7376d63deac0c838b9a2767005be8bb306ffb853")
-setManifestid(228989, "2779919052309208394", 25230608)
+setManifestid(228989, "5753583882400741046", 25108528)
 addappid(2427730)
 addappid(2427731)
 addappid(2427740)
