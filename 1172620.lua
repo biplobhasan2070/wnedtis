@@ -1,35 +1,39 @@
 -- Downloaded via ManifestHub Lua Generator
 -- Site: https://manifesthub.uk
 -- Telegram: @manifesthab
--- Date: 2026-12-12 14:32:30
+-- Date: 2026-12-26 09:17:28
 -- Game: Sea of Thieves: 2026 Edition
 -- AppID: 1172620
--- DLCs Added: 15 (14 keyless, 1 keyed, 0 keyed-missing-key)
--- Depots Added: 2
--- Manifests: 3
--- Source: Local Generation
+addappid(1172620)
+addappid(1172621, 1, "d0a7c81c3c4ec69d5646531c500f6f8e46c7a42a74c6baf68a210c8db2f82117")
+setManifestid(1172621, "2403425640977666524", 57766001728)
+addappid(2309050, 1, "e496bd343a45a22ca0148b587298f7701885f32f944ce4217de1c0ba4fb0f786")
 
-addappid(1172620, 1, "5826335db117775ac35debfae05a7afeff3331ad99059fa57939358a06fa0f6c")
+addappid(2838630)
+addappid(2838631, 1, "398266b3450812ecd97e3f428e6546c939c5ebda28899a391cafa3ff2311f2cf")
+setManifestid(2838631, "739321582875573975", 1068621200)
+addappid(2838632, 1, "bf2d7c38224c5b155dce8a0857ecc24110e9afe71c7f4205e51330b8f99373a5")
+setManifestid(2838632, "8106968498466588924", 5130352352)
 
--- DLC (15)
-addappid(1453980)  -- Sea of Thieves - Spooky Bonus Pack
-addappid(1467220)  -- Sea of Thieves - Black Friday Special Edition
-addappid(1594030)  -- Sea of Thieves: Animal Arsenal Edition
-addappid(1781320)  -- Sea of Thieves - Skeletal Sailor Starter Pack
-addappid(1928780)  -- Sea of Thieves - Brooding Buccaneer Bundle
-addappid(2307680)  -- Sea of Thieves - Deluxe Edition Pack
-addappid(2309050)  -- Sea of Thieves - Wallpapers
-addappid(2838640, 1, "68937ad2c3fcbdd9f020ab2a0bf862931c990fafd559f2fd67a362a76f4569ec")  -- The Rough Guide to Sea of Thieves eBook
-setManifestid(2838640, "502403447961499835", 29642567)
-addappid(2838650)  -- Sea of Thieves: 2024 Deluxe Bundle
-addappid(2838670)  -- Sea of Thieves: 2024 Premium Bundle
-addappid(3444920)  -- Sea of Thieves: 2025 Premium Bundle
-addappid(3444930)  -- Sea of Thieves: 2025 Deluxe Bundle
+addappid(2838640, 1, "68937ad2c3fcbdd9f020ab2a0bf862931c990fafd559f2fd67a362a76f4569ec")
+setManifestid(2838640, "502403447961499835", 13183168)
+
+addappid(4373290)
+addappid(4373291, 1, "c32296fcec362f75df2b240ea1c5d26fb683f93c5668c5c8120387361065763c")
+setManifestid(4373291, "8620163104098356392", 183080352)
+addappid(4373292, 1, "3a4cb6b30796b03b7589a53c8e577bc23cfa15094e36c392cc59f6b41f4b07d8")
+setManifestid(4373292, "2028579537499628571", 2091518256)
+
+addappid(228988, 1, "1845444d5e2cfd0ae65ae4a8fedb6e2fbf776fcc5b913ab4ac461bc9a74f8358")
+setManifestid(228988, "6645201662696499616", 22411856)
+addappid(228989, 1, "ad69276eb476cf06c40312df7376d63deac0c838b9a2767005be8bb306ffb853")
+setManifestid(228989, "5753583882400741046", 25108528)
+addappid(1453980)
+addappid(1467220)
+addappid(2307680)
+addappid(3444920)
+addappid(3444930)
 addappid(3937210)
 addappid(4373360)
 addappid(4373370)
-
--- Depots with known keys (2)
-addappid(1172621, 1, "d0a7c81c3c4ec69d5646531c500f6f8e46c7a42a74c6baf68a210c8db2f82117")  -- Sea of Thieves: 2026 Edition Depot 1172621
-setManifestid(1172621, "5453145638258076650", 58612478135)
--- 2838640 The Rough Guide to Sea of Thieves eBook ow shit we don't have the keys yet XD
+-- Join our Discord https://discord.gg/Xx2qdXCvKY
