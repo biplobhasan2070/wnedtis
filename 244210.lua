@@ -1,7 +1,7 @@
 -- Downloaded via ManifestHub Lua Generator
 -- Site: https://manifesthub.uk
 -- Telegram: @manifesthab
--- Date: 2026-12-27 17:09:07
+-- Date: 2026-12-27 20:12:28
 -- Game: Assetto Corsa
 -- AppID: 244210
 addappid(244210, 1, "f23245bf2e189422f4977c167c5b7f0d5ecccbc7a595e398f8936329d080ff12")
