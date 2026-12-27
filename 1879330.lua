@@ -1,0 +1,16 @@
+-- Downloaded via ManifestHub Lua Generator
+-- Site: https://manifesthub.uk
+-- Telegram: @manifesthab
+-- Date: 2026-12-27 13:22:55
+-- Game: WARRIORS OROCHI 3 Ultimate Definitive Edition
+-- AppID: 1879330
+addappid(1879330)
+addappid(1879331, 1, "22b5adb092b925360661b865cfb859a11116c8a3f041d4a8aa0b5db7b79fc36b")
+setManifestid(1879331, "1539022615160572190", 116272)
+addappid(1879332, 1, "0f4da0326fa3e0ef870af18b5bae9fc19f6f5ef7442e05f7137b6f1d0bdf2f7d")
+setManifestid(1879332, "6468570346559079623", 15515161248)
+addappid(1879333, 1, "a02ae77c03851be8c4441c52b0ab8503b418f832d0035ab6a13ec4ca83ce27b7")
+setManifestid(1879333, "896277143113647716", 9019440)
+addappid(1879334, 1, "04a5aab7be5b8c0cd6be58dc98053000a93293e80d52ffb5d41841173af05f7d")
+setManifestid(1879334, "1389646914835364737", 4964678960)
+-- Join our Discord https://discord.gg/Xx2qdXCvKY
