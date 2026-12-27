@@ -1,7 +1,7 @@
 -- Downloaded via ManifestHub Lua Generator
 -- Site: https://manifesthub.uk
 -- Telegram: @manifesthab
--- Date: 2026-12-25 12:17:13
+-- Date: 2026-12-27 22:49:37
 -- Game: Cyberpunk 2077
 -- AppID: 1091500
 addappid(1091500, 1, "cf941dce25dfe9090877d385fca0ded473ecc1e12a09e28698b5c8dd3c134598")
