@@ -1,7 +1,7 @@
 -- Downloaded via ManifestHub Lua Generator
 -- Site: https://manifesthub.uk
 -- Telegram: @manifesthab
--- Date: 2026-12-26 23:40:12
+-- Date: 2026-12-27 22:38:32
 -- Game: Resident Evil Requiem
 -- AppID: 3764200
 addappid(3764200, 1, "d29b7ad461b8b74dce38b7137fc00d4b5a885c5be1211767a4ecae0eaf8ddd96")
