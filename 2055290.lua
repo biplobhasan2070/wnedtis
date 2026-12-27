@@ -1,7 +1,7 @@
 -- Downloaded via ManifestHub Lua Generator
 -- Site: https://manifesthub.uk
 -- Telegram: @manifesthab
--- Date: 2026-12-25 17:23:23
+-- Date: 2026-12-27 23:18:13
 -- Game: Sonic Colors: Ultimate
 -- AppID: 2055290
 addappid(2055290)
