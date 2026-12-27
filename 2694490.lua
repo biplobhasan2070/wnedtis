@@ -1,7 +1,7 @@
 -- Downloaded via ManifestHub Lua Generator
 -- Site: https://manifesthub.uk
 -- Telegram: @manifesthab
--- Date: 2026-12-26 08:24:28
+-- Date: 2026-12-27 18:33:57
 -- Game: Path of Exile 2
 -- AppID: 2694490
 addappid(2694490, 1, "77a4e777758e12dd3d7ad4d754f79f83745dd355597bbdddef7e9a5b3a9732e4")
