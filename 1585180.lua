@@ -1,0 +1,17 @@
+-- Downloaded via ManifestHub Lua Generator
+-- Site: https://manifesthub.uk
+-- Telegram: @manifesthab
+-- Date: 2026-12-27 06:11:08
+-- Game: Drova - Forsaken Kin
+-- AppID: 1585180
+addappid(1585180, 1, "8c7c416113de482ba6d04c627f3da230066d1305b14dd95a62945b6d5d9f0eee")
+addappid(1585181, 1, "fc3dcbcad5592e37ca4820226a3f1468ca1a204ae9eb531251f35720d446a33d")
+setManifestid(1585181, "6987844007509884817", 1268891152)
+addappid(1585182, 1, "e3f3f5b9271ecc5008846fdb91f891cfec142053bee010982ef6927466254c52")
+setManifestid(1585182, "3631540262027408743", 1283481504)
+addappid(1585183, 1, "4f32074c64c045394d23435667cba9c4f623b6beab4b60d5cd63d1f72bb26576")
+setManifestid(1585183, "3588263956011865292", 1319663536)
+
+addappid(229006, 1, "9bc3e05ce55153e5c315cb18024602ca15958a7be03adc5ffbe53b00a8524416")
+setManifestid(229006, "1784011429307107530", 84953712)
+-- Join our Discord https://discord.gg/Xx2qdXCvKY
