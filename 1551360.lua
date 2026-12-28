@@ -1,7 +1,7 @@
 -- Downloaded via ManifestHub Lua Generator
 -- Site: https://manifesthub.uk
 -- Telegram: @manifesthab
--- Date: 2026-12-29 01:43:21
+-- Date: 2026-12-29 02:18:53
 -- Game: Forza Horizon 5
 -- AppID: 1551360
 addappid(1551360, 1, "c82fbc3ff45a4f2e66ad382e8c749e2e1a227555ad87298708d0d814e974b659")
