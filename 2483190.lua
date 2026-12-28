@@ -1,7 +1,7 @@
 -- Downloaded via ManifestHub Lua Generator
 -- Site: https://manifesthub.uk
 -- Telegram: @manifesthab
--- Date: 2026-12-26 01:50:58
+-- Date: 2026-12-28 16:39:47
 -- Game: Forza Horizon 6
 -- AppID: 2483190
 addappid(2483190, 1, "bca2f0f9973d929c2c6bae884058b8bf7934e9ecc8ff34d584450dfbb3215040")
@@ -21,6 +21,7 @@ addappid(4439280)
 addtoken(4439280, "4638210807385755524")
 addappid(4439290)
 addtoken(4439290, "7027096395897994901")
+addappid(4439300)
 addappid(4439750)
 addappid(4439790)
 addtoken(4439790, "17274680636771417474")
