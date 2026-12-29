@@ -1,17 +1,15 @@
 -- Downloaded via ManifestHub Lua Generator
 -- Site: https://manifesthub.uk
 -- Telegram: @manifesthab
--- Date: 2026-12-23 15:05:48
+-- Date: 2026-12-30 03:22:22
 -- Game: BeamNG.drive
 -- AppID: 284160
--- DLCs Added: 0 (0 keyless, 0 keyed, 0 keyed-missing-key)
--- Depots Added: 1
--- Manifests: 1
--- Source: Local Generation
-
 addappid(284160, 1, "10c614fbabbde67d0375ae04f35cbc597f9f49f6addbe766465e77ba7cb4a9bb")
+addappid(284161, 1, "0e77f1cd7bb3169d9885cc26c7d2ef9fffc02c8c49671bec7b7308dd6cf86229")
+setManifestid(284161, "3929003974364820703", 21149653568)
 
--- Depots with known keys (1)
-addappid(284161, 1, "0e77f1cd7bb3169d9885cc26c7d2ef9fffc02c8c49671bec7b7308dd6cf86229")  -- BeamNG.drive Depot 284161
-setManifestid(284161, "3929003974364820703", 59272346431)
--- Discord: https://discord.gg/Xx2qdXCvKY
+addappid(228989, 1, "ad69276eb476cf06c40312df7376d63deac0c838b9a2767005be8bb306ffb853")
+setManifestid(228989, "5753583882400741046", 25108528)
+addappid(228990, 1, "44d8c45ce229a11c4f231a3d2a350eaf80b0d69a8af938ec7ccca720f694b0e8")
+setManifestid(228990, "1829726630299308803", 100658080)
+-- Join our Discord https://discord.gg/Xx2qdXCvKY
