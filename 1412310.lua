@@ -17,8 +17,8 @@ addappid(1412310)
 
 -- Depots with known keys (4)
 addappid(1412311, 1, "68892300961ed5f04a8b05c345fefefc14337090896cbec59785d19ee8bb3d92")  -- Girls! Girls! Girls!? windows english depot
-setManifestid(1412311, "4992532624492622841", 1388895289)
+setManifestid(1412311, "3878373524353441519")
 addappid(1412312, 1, "2dcf29cf29b0f324e3e40665b173b768d288978033d4abfd12a8e763f0217d29")  -- Girls! Girls! Girls!? linux english depot
-setManifestid(1412312, "1959330510769716828", 1410536143)
+setManifestid(1412312, "3850523497353291609", 1410536143)
 -- 4782080 Girls! Girls! Girls!? - Digital Artbook ow shit we don't have the keys yet XD
 -- 5532920 Girls! Girls! Girls!? - Open to Close: A Nanase Christmas ow shit we don't have the keys yet XD
