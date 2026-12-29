@@ -1,0 +1,21 @@
+-- Downloaded via ManifestHub Lua Generator
+-- Site: https://manifesthub.uk
+-- Telegram: @manifesthab
+-- Date: 2026-12-29 16:16:23
+-- Game: Portal Stories: Mel
+-- AppID: 317400
+addappid(317400, 1, "15006a6f462cb74c47240973c6c5767854a280cf81fe17f635de7a264bd445ec")
+addappid(317401, 1, "6eb241df0f12ab55e23c9953fe3d0bb2a02e5c3cd8d4dfa66b83a8a52bc4c323")
+setManifestid(317401, "3550077299577370804", 3597428144)
+addappid(317402, 1, "c6de4e5fb768e8335bf40d39f6fbeb73ae55413d8c76c621ca4b8da46dd215ec")
+setManifestid(317402, "3776852743950174506", 30226928)
+addappid(317403, 1, "bbdb81eac96c2357a8e47fd919ec25e19c8b7c35264d1ac35f85165b9d02d811")
+setManifestid(317403, "1584205824293281247", 17522800)
+addappid(317404, 1, "fddd56c07bc0626b092f56c8c3112382469f0b49e7ff782c3ede06e3bde1bd4e")
+setManifestid(317404, "971655374316796271", 23348112)
+addappid(317405, 1, "ceb59b564b1256b88199f5fcf1abd8c3166259fdde0acbf2b4882127de3fc24b")
+setManifestid(317405, "6128882622916200108", 1179156992)
+
+addappid(322420, 1, "6e3267eb703f0251e15c30ab42c4a9d125711bbc2a9cb18af34f7863edbf8f9e")
+setManifestid(322420, "6310617984771313998", 227065648)
+-- Join our Discord https://discord.gg/Xx2qdXCvKY
