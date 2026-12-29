@@ -1,7 +1,7 @@
 -- Downloaded via ManifestHub Lua Generator
 -- Site: https://manifesthub.uk
 -- Telegram: @manifesthab
--- Date: 2026-12-29 16:31:43
+-- Date: 2026-12-29 17:39:12
 -- Game: Crimson Desert Enhanced
 -- AppID: 3321460
 addappid(3321460, 1, "dc014470e47064263f3003feb526a87cc64784292e2a608455d18fa70ec2c1e0")
