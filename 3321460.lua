@@ -1,36 +1,38 @@
--- 3321460's Lua and Manifest Created by Hubcap Manifest
--- Crimson Desert Enhanced
--- Created: August 28, 2026 at 10:21:04 EDT
--- Website: https://hubcapmanifest.com/
--- Total Depots: 8
--- Total DLCs: 3
--- Shared Depots: 1
+-- Downloaded via ManifestHub Lua Generator
+-- Site: https://manifesthub.uk
+-- Telegram: @manifesthab
+-- Date: 2026-12-29 16:31:43
+-- Game: Crimson Desert Enhanced
+-- AppID: 3321460
+addappid(3321460, 1, "dc014470e47064263f3003feb526a87cc64784292e2a608455d18fa70ec2c1e0")
+addappid(3321461, 1, "e2e570c84eb8b4cfe9c20268cd30b84f8c1c7c076691c92ae8c5ba7b510b8a95")
+setManifestid(3321461, "131567423428803613", 115040206560)
+addappid(3321462, 1, "6eb3bfe7d16b9eb6441dba4f7d18b341fe83ab2f1e9385d042ce622f38a600cb")
+setManifestid(3321462, "3226983618206849087", 114057118160)
+addappid(3321463, 1, "5c5b7a3590b231b68c3c0e9c33b4ced510f2281cc35ab7f552ab782931ce22b3")
+setManifestid(3321463, "3006173213158267549", 2933428976)
+addappid(5555931, 1, "300fc8c8bb48102b4b6b93b9386075fdf894deedfc89d15b2a5af1a70920f198")
+setManifestid(5555931, "918662222574211913", 352796736)
+addappid(5555932, 1, "0a2fd4e61fc3f3608b2cc69dba66e8dfd7802aab986574d688f326a5413da2ce")
+setManifestid(5555932, "2871814400092747740", 1888288016)
 
--- MAIN APPLICATION
-addappid(3321460, 1, "dc014470e47064263f3003feb526a87cc64784292e2a608455d18fa70ec2c1e0") -- Crimson Desert Enhanced
--- MAIN APP DEPOTS
-addappid(3321461, 1, "e2e570c84eb8b4cfe9c20268cd30b84f8c1c7c076691c92ae8c5ba7b510b8a95") -- Depot 3321461
-setManifestid(3321461, "1352954998473096876", 151872137674)
-addappid(3321462, 1, "6eb3bfe7d16b9eb6441dba4f7d18b341fe83ab2f1e9385d042ce622f38a600cb") -- Depot 3321462
-setManifestid(3321462, "5607105037429204076", 158540216214)
-addappid(3321463, 1, "5c5b7a3590b231b68c3c0e9c33b4ced510f2281cc35ab7f552ab782931ce22b3") -- Depot 3321463
-setManifestid(3321463, "340048344264117837", 1811013086)
-addappid(3321464, 1, "2333a1f0f77d75fa09864aeb71fa6fbafc6ee59bde5f1f13922cba1a0c8aa777") -- Depot 3321464
-setManifestid(3321464, "5642887091339061258", 1942259343)
-addappid(3321465, 1, "58dfe68b6d03e20bef08407af32e2c1c53ec82e8197e4acff6018a16d5da2b51") -- Depot 3321465
-setManifestid(3321465, "1965487524395374753", 1669959656)
-addappid(3321466, 1, "0456065fe718c350f1f71a6bb81e5601ab8a747e8b0c002efa6fd8db27caa4ed") -- Depot 3321466
-setManifestid(3321466, "6632512517859786202", 1914234174)
-addappid(3321467, 1, "b8a8a3d8540f34ce307c425fc47acd66a35b7d19d24004ceee088aa8fdd0d407") -- Depot 3321467
-setManifestid(3321467, "2449267919574317213", 1795490051)
--- SHARED DEPOTS (from other apps)
-addappid(228989, 1, "ad69276eb476cf06c40312df7376d63deac0c838b9a2767005be8bb306ffb853") -- VC 2022 Redist (Shared from App 228980)
-setManifestid(228989, "5753583882400741046", 25674515)
--- DLCS WITHOUT DEDICATED DEPOTS
-addappid(4024620) -- Crimson Desert - Deluxe Pack
-addappid(4024630) -- Crimson Desert - Pre Order Pack
+addappid(4572870)
+addappid(4572871, 1, "fd5557767303d9a63b0b31b6a22cd1368e5d82a692e64d041890100ea0c330c4")
+setManifestid(4572871, "6173128065949955413", 705188272)
+addappid(4572872, 1, "e071efcdac5de6bf1b6620a3110cb3ab7799943ee634eed2970db8732eeb817e")
+setManifestid(4572872, "1021886354207583209", 5084474448)
+
+addappid(5001840)
+addappid(5001841, 1, "acdfc98ea33a95a12d41984312bdf40696ff42994fbabb495627f7e660b12def")
+setManifestid(5001841, "2267214087229508435", 23341981504)
+
+addappid(5555930)
+
+addappid(228989, 1, "ad69276eb476cf06c40312df7376d63deac0c838b9a2767005be8bb306ffb853")
+setManifestid(228989, "5753583882400741046", 25108528)
+addappid(4024620)
+addappid(4024630)
 addtoken(4024630, "17135069641874014023")
-addappid(4193060) -- Crimson Desert - Ultimate Pack
--- EMPTY DEPOTS (no content on any branch)
--- addappid(3321469) -- Depot 3321469 (empty depot)
--- addappid(4783050) -- Depot 4783050 (empty depot)
+addappid(4193060)
+addappid(5020770)
+-- Join our Discord https://discord.gg/Xx2qdXCvKY
