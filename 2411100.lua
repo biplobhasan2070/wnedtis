@@ -1,0 +1,10 @@
+-- Downloaded via ManifestHub Lua Generator
+-- Site: https://manifesthub.uk
+-- Telegram: @manifesthab
+-- Date: 2026-12-29 23:40:07
+-- Game: Mind Control: Bloody Renaissance
+-- AppID: 2411100
+addappid(2411100)
+addappid(2411101, 1, "0cf7adf323dde864fafc32a5fc60c254f7e1e82b4c7f5dc242aa26216a3e917d")
+setManifestid(2411101, "43086346641182779", 2339325520)
+-- Join our Discord https://discord.gg/Xx2qdXCvKY
