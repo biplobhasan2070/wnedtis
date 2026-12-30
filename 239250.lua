@@ -1,0 +1,27 @@
+-- Downloaded via ManifestHub Lua Generator
+-- Site: https://manifesthub.uk
+-- Telegram: @manifesthab
+-- Date: 2026-12-30 21:35:50
+-- Game: App 239250
+-- AppID: 239250
+addappid(239250)
+addappid(239251, 1, "b635cb1d05c79eddc5134d263a5e1f5c7c1313164fcbd0719f9180b928e22fca")
+setManifestid(239251, "1226023887416828730", 0)
+addappid(239252, 1, "b612e999d88d9915da468c742090b3a97ecfcbc4ef45861e3c70ccab4e8a584e")
+setManifestid(239252, "2375320566973906458", 0)
+
+addappid(273150, 1, "5561c0bd3e7c780925757243f3245ae7fc8917ae0962e20442150155c2dc85d2")
+setManifestid(273150, "8370046001627384882", 0)
+
+addappid(273151, 1, "aec024688ab7fa7a993085c346cbfb0364da705ffb16cc18c832e6862ea3136a")
+setManifestid(273151, "405805244165756816", 0)
+
+addappid(273152, 1, "553beea2707ee1c3c7dad6158290fa67187c7df8c1623bbf60338b904f65a5d7")
+setManifestid(273152, "1871440306523109808", 0)
+
+addappid(273153, 1, "aea29d83dddce9728db9b9e4414e50022099f63c1a7557afd29a4583742adeed")
+setManifestid(273153, "821635574310130595", 0)
+
+addappid(228990, 1, "44d8c45ce229a11c4f231a3d2a350eaf80b0d69a8af938ec7ccca720f694b0e8")
+setManifestid(228990, "1829726630299308803", 100658080)
+-- Join our Discord https://discord.gg/Xx2qdXCvKY
