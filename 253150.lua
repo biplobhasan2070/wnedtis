@@ -1,0 +1,19 @@
+-- Downloaded via ManifestHub Lua Generator
+-- Site: https://manifesthub.uk
+-- Telegram: @manifesthab
+-- Date: 2026-12-31 02:51:22
+-- Game: Halfway
+-- AppID: 253150
+addappid(253150, 1, "4d3410d1d323cdc50856da4ee0c02d8ff21eeaed060b9f4cc2be5182fcabecef")
+addappid(253151, 1, "d0581e243c602ab3d8839886f6985926ae17d3f04b6d714bc2b928339994db72")
+setManifestid(253151, "2054655058113348936", 181178672)
+addappid(253152, 1, "9a504fd8fba7ed049fa98b591136e1b52c221ea6182d14eca8262b4e691ff132")
+setManifestid(253152, "7486992941536397541", 186214384)
+addappid(253153, 1, "eaf5e337be86298362252e6b16dc1fb86db4a4009e18bc0f866cad6b1a71b046")
+setManifestid(253153, "7953923163101763360", 186574928)
+addappid(253154, 1, "4b1eebeb9a305c8219de73e1de67a4ca4feecfb72089c07ad163cf5e2c3f76da")
+setManifestid(253154, "6328378722838445335", 184841856)
+
+addappid(228983, 1, "77c8e812cd79e67e2d376721253ebb07e06b3646f05671c6c9517b27be14734b")
+setManifestid(228983, "8124929965194586177", 19214528)
+-- Join our Discord https://discord.gg/Xx2qdXCvKY
