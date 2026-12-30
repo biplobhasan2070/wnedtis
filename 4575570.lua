@@ -1,7 +1,7 @@
 -- Downloaded via ManifestHub Lua Generator
 -- Site: https://manifesthub.uk
 -- Telegram: @manifesthab
--- Date: 2026-12-30 09:11:20
+-- Date: 2026-12-30 09:11:34
 -- Game: Noctilucent: Before Dawn – Collector’s Edition
 -- AppID: 4575570
 addappid(4575570)
