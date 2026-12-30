@@ -1,0 +1,10 @@
+-- Downloaded via ManifestHub Lua Generator
+-- Site: https://manifesthub.uk
+-- Telegram: @manifesthab
+-- Date: 2026-12-30 18:15:21
+-- Game: WARZONE
+-- AppID: 712230
+addappid(712230)
+addappid(712231, 1, "cc1a81f8f8b5e37135a781c7025c576af6d762393cfa44495cfd108665fc40c3")
+setManifestid(712231, "7814108575870160292", 309572736)
+-- Join our Discord https://discord.gg/Xx2qdXCvKY
