@@ -1,7 +1,7 @@
 -- Downloaded via ManifestHub Lua Generator
 -- Site: https://manifesthub.uk
 -- Telegram: @manifesthab
--- Date: 2026-12-30 03:22:22
+-- Date: 2026-12-31 22:16:27
 -- Game: BeamNG.drive
 -- AppID: 284160
 addappid(284160, 1, "10c614fbabbde67d0375ae04f35cbc597f9f49f6addbe766465e77ba7cb4a9bb")
