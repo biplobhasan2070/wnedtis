@@ -1,7 +1,7 @@
 -- Downloaded via ManifestHub Lua Generator
 -- Site: https://manifesthub.uk
 -- Telegram: @manifesthab
--- Date: 2026-12-31 12:21:58
+-- Date: 2026-12-31 12:22:07
 -- Game: Fernbus Simulator - MAN Lion's Intercity
 -- AppID: 1026740
 addappid(1026740)
