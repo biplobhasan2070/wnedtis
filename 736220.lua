@@ -1,0 +1,21 @@
+-- Downloaded via ManifestHub Lua Generator
+-- Site: https://manifesthub.uk
+-- Telegram: @manifesthab
+-- Date: 2026-12-31 12:45:11
+-- Game: Squad 44
+-- AppID: 736220
+addappid(736220, 1, "e425e386c250246b7e19df0785fe1498b1e0bfc44331c83ddf001afee4650b6c")
+addappid(736221, 1, "672051e5cb7894f0c6168ddb34c61671100323d964ab8d5dba04eda83db1a5d2")
+setManifestid(736221, "8753773028595714005", 43726120592)
+
+addappid(228984, 1, "df7df98d3134f5e0009d5ebcaaf3bbb91ea2f7cbad81a37a9d16bc1835f57068")
+setManifestid(228984, "2547553897526095397", 13436144)
+addappid(228986, 1, "51dd3611d28621644730736f3bb1fd6b960053a45cd79123f2b9a80c9181dad5")
+setManifestid(228986, "8782296191957114623", 23045488)
+addappid(228989, 1, "ad69276eb476cf06c40312df7376d63deac0c838b9a2767005be8bb306ffb853")
+setManifestid(228989, "2779919052309208394", 25230608)
+addappid(228990, 1, "44d8c45ce229a11c4f231a3d2a350eaf80b0d69a8af938ec7ccca720f694b0e8")
+setManifestid(228990, "1829726630299308803", 100658080)
+addappid(848990)
+addappid(848991)
+-- Join our Discord https://discord.gg/Xx2qdXCvKY
