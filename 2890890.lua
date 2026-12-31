@@ -1,0 +1,13 @@
+-- Downloaded via ManifestHub Lua Generator
+-- Site: https://manifesthub.uk
+-- Telegram: @manifesthab
+-- Date: 2026-12-31 18:17:52
+-- Game: LingerieS / ランジェリーズ
+-- AppID: 2890890
+addappid(2890890)
+addappid(2890891, 1, "e60c94dbc93d4ff68753b42b9b3e597d749b8739eba27c0ea016196fd04888a3")
+setManifestid(2890891, "6222060959348277703", 1723899712)
+
+addappid(2893920, 1, "55fc8b745cd9389c7001ea343fb1aceaec46bdcacca640897db70e4fed2210e4")
+setManifestid(2893920, "652508476376739847", 1980544256)
+-- Join our Discord https://discord.gg/Xx2qdXCvKY
