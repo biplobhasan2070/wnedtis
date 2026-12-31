@@ -1,0 +1,18 @@
+-- Downloaded via ManifestHub Lua Generator
+-- Site: https://manifesthub.uk
+-- Telegram: @manifesthab
+-- Date: 2026-12-31 21:48:44
+-- Game: Rebel Inc: Escalation
+-- AppID: 1088790
+addappid(1088790, 1, "d2374e196fa07e7cd8715ae590230dadc1c8fbe12d4dba9eb1d73d5ba922db3d")
+addappid(1088791, 1, "a04085dbd60c4f3505ae81ad1701e9ab8a9804184fafa9c8e31cc160f0315810")
+setManifestid(1088791, "3415240804576997206", 592979952)
+addappid(1088792, 1, "091b2d5ce532a4f270ec898cefed77d63be6be8dfeefabee852eb02bd821990d")
+setManifestid(1088792, "8747952274352158450", 54491632)
+addappid(1088793, 1, "1491e889a9ffaa46a416e62ac5e5a4ce4a87eedca6e622f7c258591c525e7bb4")
+setManifestid(1088793, "7759834959815635259", 618096352)
+addappid(1088794, 1, "0f8ee2e16b509a3239228ab2dea38122c302f625f315b813142c707259f31c06")
+setManifestid(1088794, "5151455874700667487", 70920192)
+addappid(1747950)
+addappid(2114460)
+-- Join our Discord https://discord.gg/Xx2qdXCvKY
