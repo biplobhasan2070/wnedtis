@@ -1,7 +1,7 @@
 -- Downloaded via ManifestHub Lua Generator
 -- Site: https://manifesthub.uk
 -- Telegram: @manifesthab
--- Date: 2027-01-01 11:29:42
+-- Date: 2027-01-01 11:52:14
 -- Game: Dawn of Man
 -- AppID: 858810
 addappid(858810, 1, "cab80d4065b0fb0eb10b3003c0f495f81f99b6e7dc75e880a72f0789137ce47c")
