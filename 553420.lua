@@ -1,0 +1,18 @@
+-- Downloaded via ManifestHub Lua Generator
+-- Site: https://manifesthub.uk
+-- Telegram: @manifesthab
+-- Date: 2027-01-01 17:10:04
+-- Game: TUNIC
+-- AppID: 553420
+addappid(553420)
+addappid(553422, 1, "07afa2104cb580674d8b8cb09b48c338768bf256a3555e10d3a5876a1a44aa06")
+setManifestid(553422, "3001314299650182457", 1347270224)
+addappid(553423, 1, "484b1bd155071096807adc360d658dc1041d5228e01ab0fe658f03e6738497e7")
+setManifestid(553423, "2843757291572825323", 1363564128)
+
+addappid(1928140)
+addappid(1928141, 1, "710d73c4141c73683893786213a450152dbeeed4d7158a106b522bf76baf7d41")
+setManifestid(1928141, "4702785820938042584", 431557840)
+addappid(1928142, 1, "2850ed92913d55211b7fdbe1b01c64ec8cd645ce0cec09508c854de7cf75b511")
+setManifestid(1928142, "8419190336620755006", 1962259120)
+-- Join our Discord https://discord.gg/Xx2qdXCvKY
