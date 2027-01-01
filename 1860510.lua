@@ -1,0 +1,25 @@
+-- Downloaded via ManifestHub Lua Generator
+-- Site: https://manifesthub.uk
+-- Telegram: @manifesthab
+-- Date: 2027-01-01 11:50:13
+-- Game: Total Conflict: Resistance
+-- AppID: 1860510
+addappid(1860510, 1, "a815a935bf6125fec3ff1d1609f551efc617a90f2176a90beac941e21f432469")
+addappid(1860511, 1, "6da400d94115d37c6474b287e5f8e41e78ec2083d54ff7dffd6d1b3b2dc8dc0d")
+setManifestid(1860511, "5541822494384944662", 33849146112)
+
+addappid(2336780)
+addappid(2336781, 1, "ec410f8cfd9d2abc6d1e8c14ef0bffd41ca47c28650b0b56993397b2df9b1ca5")
+setManifestid(2336781, "9006593244154325920", 143173728)
+addappid(2336782, 1, "0bfd522f55d87ce73e94c976716221e18ae23c9f3792e9d2eb861f0f7ac9e7e3")
+setManifestid(2336782, "4032484244244502571", 942431424)
+
+addappid(228988, 1, "1845444d5e2cfd0ae65ae4a8fedb6e2fbf776fcc5b913ab4ac461bc9a74f8358")
+setManifestid(228988, "6645201662696499616", 22411856)
+addappid(228990, 1, "44d8c45ce229a11c4f231a3d2a350eaf80b0d69a8af938ec7ccca720f694b0e8")
+setManifestid(228990, "1829726630299308803", 100658080)
+addappid(229003, 1, "8e0ded6e1d9481eb286217322054ce7b0b8243daae770f31a30667752b1a3c63")
+setManifestid(229003, "8740933542064151477", 42914928)
+addappid(2628270)
+addappid(2808880)
+-- Join our Discord https://discord.gg/Xx2qdXCvKY
