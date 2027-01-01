@@ -1,0 +1,20 @@
+-- Downloaded via ManifestHub Lua Generator
+-- Site: https://manifesthub.uk
+-- Telegram: @manifesthab
+-- Date: 2027-01-01 18:00:22
+-- Game: Sickness Demo
+-- AppID: 431420
+addappid(431420)
+addappid(431421, 1, "15d3bcae8b7c0b4d60dfab35cc0e6ae680235523210ef02b28013610dddeaeed")
+setManifestid(431421, "6097920877646369418", 0)
+addappid(431422, 1, "574caccaac9dfeb38c241e7278b0fbc9f90318507ae8f81d6fb32e2cd44bdcd7")
+setManifestid(431422, "3292876562971495138", 140369360)
+addappid(431423, 1, "0f3b0063aed22c8e06c09f46496dcfd840421e06e5754d1830ed7a55851bea61")
+setManifestid(431423, "1102707657574802629", 140169024)
+addappid(431424, 1, "62656b6433869b9d4010839fe08a8aa5cf8f2f455cd488c878f449fc4a8f6cf6")
+setManifestid(431424, "6157304371262289526", 137021776)
+addappid(431425, 1, "96ce0146fe57b340e9259a42044abacd26ef0ece3864e39f919b682d71362fba")
+setManifestid(431425, "4473462988664721288", 137024944)
+addappid(431426, 1, "2b122c352df7a6e03d6ab04278a6da313765d40a4a7bb340c4dcab7b7453a5ce")
+setManifestid(431426, "3450971173335863568", 136490768)
+-- Join our Discord https://discord.gg/Xx2qdXCvKY
