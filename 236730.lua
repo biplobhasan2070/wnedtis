@@ -1,0 +1,21 @@
+-- Downloaded via ManifestHub Lua Generator
+-- Site: https://manifesthub.uk
+-- Telegram: @manifesthab
+-- Date: 2027-01-02 19:09:19
+-- Game: Anomaly 2
+-- AppID: 236730
+addappid(236730, 1, "d68da914fbfe5c764388ba9ce8a55c006ff5998f3efc920481b2397a5d6219c0")
+addappid(236731, 1, "c32209eafcb06ed627834bfbc91b499f975a62bedceac5f23c2538473726eb3a")
+setManifestid(236731, "1384391125629841708", 0)
+addappid(236732, 1, "1ebae66663757bd8e1f5a2185ada5bd648267626f028b7a3fafc382aba3d38eb")
+setManifestid(236732, "8781208941378852761", 0)
+addappid(236733, 1, "a7630c4822c5c0fdbe61388b58408ecb7e80841b342061a17384de0aef9e7429")
+setManifestid(236733, "7281520730800682880", 0)
+addappid(236734, 1, "ecca2ebbebd0d519dfc3f34879689520c1be0e52cc8486979801062cf4d4f13e")
+setManifestid(236734, "2123453049879989209", 0)
+
+addappid(228983, 1, "77c8e812cd79e67e2d376721253ebb07e06b3646f05671c6c9517b27be14734b")
+setManifestid(228983, "8124929965194586177", 19214528)
+addappid(228990, 1, "44d8c45ce229a11c4f231a3d2a350eaf80b0d69a8af938ec7ccca720f694b0e8")
+setManifestid(228990, "1829726630299308803", 100658080)
+-- Join our Discord https://discord.gg/Xx2qdXCvKY
