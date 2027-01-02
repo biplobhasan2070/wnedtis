@@ -1,7 +1,7 @@
 -- Downloaded via ManifestHub Lua Generator
 -- Site: https://manifesthub.uk
 -- Telegram: @manifesthab
--- Date: 2027-01-02 08:44:49
+-- Date: 2027-01-02 08:45:05
 -- Game: Kinky Fight Club 2
 -- AppID: 2578360
 addappid(2578360)
