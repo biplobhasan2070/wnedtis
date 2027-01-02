@@ -1,7 +1,7 @@
 -- Downloaded via ManifestHub Lua Generator
 -- Site: https://manifesthub.uk
 -- Telegram: @manifesthab
--- Date: 2026-12-28 20:14:54
+-- Date: 2027-01-02 19:30:38
 -- Game: Five Hearts Under One Roof season2
 -- AppID: 3731020
 addappid(3731020)
