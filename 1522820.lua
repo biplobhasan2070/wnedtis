@@ -1,0 +1,24 @@
+-- Downloaded via ManifestHub Lua Generator
+-- Site: https://manifesthub.uk
+-- Telegram: @manifesthab
+-- Date: 2027-01-02 18:59:06
+-- Game: Orcs Must Die! 3
+-- AppID: 1522820
+addappid(1522820, 1, "a63fbcff24e9b9651df2dc64313db00aa5135f5460b527caa507a7c4d7940100")
+addappid(1522821, 1, "5c5a37b435d9eef062eaf42d50bc6406d1b5b39b7b0a78023b11b26e02517422")
+setManifestid(1522821, "4994883792205412410", 11032557184)
+
+addappid(1661400)
+addappid(1661401, 1, "2e2cf1760b96066f41d3ea5f928ba77f3a256ebd5e113bf71c1725f312952ab9")
+setManifestid(1661401, "640199261718592554", 138352432)
+addappid(1661402, 1, "a0b86e69b999fa8b395d5bc53a40fe14913d9bb975d0229d7419fc4011462528")
+setManifestid(1661402, "4385487055137855107", 786869440)
+
+addappid(228988, 1, "1845444d5e2cfd0ae65ae4a8fedb6e2fbf776fcc5b913ab4ac461bc9a74f8358")
+setManifestid(228988, "6645201662696499616", 22411856)
+addappid(228990, 1, "44d8c45ce229a11c4f231a3d2a350eaf80b0d69a8af938ec7ccca720f694b0e8")
+setManifestid(228990, "1829726630299308803", 100658080)
+addappid(1669920)
+addappid(1781510)
+addappid(1936590)
+-- Join our Discord https://discord.gg/Xx2qdXCvKY
