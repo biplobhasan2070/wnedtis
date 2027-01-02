@@ -1,0 +1,20 @@
+-- Downloaded via ManifestHub Lua Generator
+-- Site: https://manifesthub.uk
+-- Telegram: @manifesthab
+-- Date: 2027-01-02 09:53:37
+-- Game: Geo-Political Simulator 2026 Edition
+-- AppID: 4021780
+addappid(4021780)
+addappid(4021781, 1, "438160fadb31dce47aa4f362366f24c7c0457384d6078b216aee9eef19e35e98")
+setManifestid(4021781, "6748500060642459813", 6459573808)
+addappid(4021782, 1, "c7dd235961562b90c5e823a659cea586df115ac625177a3729b9d9664b7c62a1")
+setManifestid(4021782, "4705111136105962653", 490002896)
+addappid(4021783, 1, "741b179f662e7e8e0e53058cfb2237365121e323cad1e03e18b9247b389a8a72")
+setManifestid(4021783, "4358398833094821971", 18641584)
+addappid(4021784, 1, "0e6ad31d07572f3037b3cb31a86cdbdbf5ea574ecfa3028191e9ce012e3f131e")
+setManifestid(4021784, "8119960691311651820", 480870288)
+addappid(4021785, 1, "04661ead484cf5c300f4a52142bcb191034e03234485a43299b647aad1c3d84b")
+setManifestid(4021785, "8041551896371730611", 1647168)
+addappid(4025710)
+addappid(4025720)
+-- Join our Discord https://discord.gg/Xx2qdXCvKY
